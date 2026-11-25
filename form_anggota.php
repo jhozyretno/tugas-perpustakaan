@@ -12,7 +12,7 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
         h1 { color: purple; }
         label { display: block; margin-top: 12px; font-weight: bold; }
         input[type="text"], input[type="number"], input[type="email"], 
-              select, textarea { width: 320px; padding: 6px; }
+            select, textarea { width: 320px; padding: 6px; }
         button { margin-top: 16px; padding: 8px 20px; }
         .sukses { background: #e6f4ea; border-left:5px solid #2e7d32; 
                 padding: 10px; width: 320px; }
@@ -21,7 +21,9 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
 <body>
     <h1>Form Pendaftaran Anggota Perpustakaan</h1>
 
-     <?php if ($status === "sukses") { ?>
+    <a href="data_anggota.php">Daftar Anggota</a>
+    
+    <?php if ($status === "sukses") { ?>
         <p class="sukses">Data mahasiswa berhasil disimpan.</p>
     <?php } ?>
 
